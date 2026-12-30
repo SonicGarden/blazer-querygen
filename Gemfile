@@ -13,7 +13,7 @@ gem "sqlite3", "~> 2.10" # For tests
 
 gem "rubocop", "~> 1.92"
 
-gem "rubocop-minitest", "~> 0.41.0", group: :development
+gem "rubocop-minitest", "~> 0.42.0", group: :development
 gem "rubocop-rake", "~> 0.7.1", group: :development
 
 # For sandbox app
